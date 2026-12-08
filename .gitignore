@@ -11,3 +11,7 @@ everything
 *.BIN
 *.OV?
 *.DAT
+.DS_Store
+*.dSYM
+Makefile.original
+Makefile
